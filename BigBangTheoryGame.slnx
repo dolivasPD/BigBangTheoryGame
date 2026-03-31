@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BigBangTheoryGame.Api/BigBangTheoryGame.Api.csproj" />
+  <Project Path="BigBangTheoryGame.Infrastructure/BigBangTheoryGame.Infrastructure.csproj" />
+  <Project Path="BigBangTheoryGame.Tests/BigBangTheoryGame.Tests.csproj" />
+</Solution>
