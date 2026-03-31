@@ -12,8 +12,7 @@ const CENTER = SIZE / 2;
 const RADIUS = 120;
 const BTN = 96; // matches w-24 (6rem)
 
-// Compute the center point of each button slot.
-// Angle 0 = top (−π/2 from the positive x-axis), then clockwise.
+// Center point of each button slot, starting from top and going clockwise.
 const slots = PENTAGON_ORDER.map((_, i) => {
     const angle = -Math.PI / 2 + (i * 2 * Math.PI) / 5;
     return {
@@ -22,8 +21,7 @@ const slots = PENTAGON_ORDER.map((_, i) => {
     };
 });
 
-// Pentagon outer edges + inner star diagonals — together these are all 10
-// "beats" connections of the game (each choice beats exactly 2 others).
+// Outer pentagon edges + inner star diagonals = all 10 "beats" connections.
 const EDGES: [number, number][] = [
     [0, 1], [1, 2], [2, 3], [3, 4], [4, 0], // outer pentagon
     [0, 2], [1, 3], [2, 4], [3, 0], [4, 1], // inner star
